@@ -1,0 +1,60 @@
+# --- Python bytecode / caches ---
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Virtual environments (THIS fixes your issue) ---
+.venv/
+venv/
+env/
+ENV/
+.ENV/
+
+# --- Packaging / build ---
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Environment files / secrets ---
+.env
+.env.*
+!.env.example
+
+# --- SQLite / local databases ---
+*.db
+*.sqlite
+*.sqlite3
+
+# --- Logs ---
+*.log
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- IDEs ---
+.vscode/
+.idea/
+
+# --- Streamlit ---
+.streamlit/
+# Streamlit sometimes creates files in working dir
+*.streamlit
+
+# --- Jupyter ---
+.ipynb_checkpoints/
+
+# --- Reports / charts / outputs ---
+evaluation_metrics.png
+evaluation_report.md
+*.png
+*.csv
+
+# --- Coverage ---
+.coverage
+htmlcov/
+coverage.xml
